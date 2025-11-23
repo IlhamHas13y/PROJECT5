@@ -18,7 +18,7 @@ class Model
 		}
 
 		try {
-			$this->db = new PDO("mysql:host=localhost;dbname=dbproject5", "root", "root");
+			$this->db = new PDO("mysql:host=localhost;dbname=database", "root", "");
 		} catch (\Exception $e) {
 			// Pada environment development Whoops akan menangani error; jangan die() di produksi
 			die("error! " . $e->getMessage());
